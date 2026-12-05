@@ -18,10 +18,11 @@
   &nbsp;
   <a href="https://huggingface.co/datasets/YijingGuo/PanoCity"><img src="assets/readme/dataset.png" alt="PanoCity dataset on Hugging Face" height="36"></a>
   &nbsp;
-  <a href="#reconstruction-demos"><img src="assets/readme/demos.png" alt="Reconstruction demos" height="36"></a>
+  <a href="https://yijingguo-june.github.io/PanoVGGT/#demos"><img src="assets/readme/demos.png" alt="Interactive reconstruction demos" height="36"></a>
 </p>
 
 <p>
+  <a href="https://yijingguo-june.github.io/PanoVGGT/">Project Page</a> &nbsp;·&nbsp;
   <a href="#overview">Overview</a> &nbsp;·&nbsp;
   <a href="#method">Method</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
